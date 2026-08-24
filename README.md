@@ -54,12 +54,10 @@ az login
 
 ## Screenshots
 
-mkdir screenshots
-
-mv ~/Desktop/"Screenshot 2026-08-24 at 11.10.38.png" screenshots/local-container-test.png
-mv ~/Desktop/"Screenshot 2026-08-24 at 11.50.59.png" screenshots/aci-live-page.png
-mv ~/Desktop/"Screenshot 2026-08-24 at 12.14.04.png" screenshots/aca-live-page.png
-mv ~/Desktop/"Screenshot 2026-08-24 at 12.20.06.png" screenshots/aca-replica-scaleout.png
+![Container running locally on Mac](screenshots/local-container-test.png)
+![Container live on Azure Container Instances](screenshots/aci-live-page.png)
+![Container live on Azure Container Apps](screenshots/aca-live-page.png)
+![Container Apps scaled to 3 replicas under load](screenshots/aca-replica-scaleout.png)
 
 ## ACI vs ACA: What This Project Actually Demonstrated
 
