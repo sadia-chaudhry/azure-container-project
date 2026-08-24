@@ -87,6 +87,4 @@ The scaling behavior itself turned out to be the most interesting part. A load t
 - Provision a container using Azure Container Apps, with sizing and min/max replica scaling
 - Compare and explain the scaling behavior differences between Azure Monitor-based and KEDA-based autoscaling
 
-## Author
-
-Sadia — built while studying for AZ-104, Microsoft Azure Administrator Associate.
+By Sadia Chaudhry
